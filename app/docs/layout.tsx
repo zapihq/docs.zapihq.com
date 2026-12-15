@@ -12,7 +12,14 @@ import { buttonVariants } from "fumadocs-ui/components/ui/button";
 
 export default function Layout({ children }: LayoutProps<"/docs">) {
   return (
-    <DocsLayout tree={getDocsPageTree()} {...baseOptions()} links={[]}>
+    <DocsLayout
+      tree={getDocsPageTree()}
+      {...baseOptions()}
+      links={[
+        { text: "Dev Studio", url: "/prototype/dev-studio" },
+        { text: "Changelog", url: "/changelog" },
+      ]}
+    >
       <AISearch>
         <AISearchPanel />
         <AISearchTrigger
