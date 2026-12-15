@@ -88,6 +88,7 @@ export function baseOptions(): BaseLayoutProps {
           },
         ],
       },
+      { text: "Dev Studio", url: "/prototype/dev-studio" },
       { text: "Changelog", url: "/changelog" },
     ],
     slots: {
